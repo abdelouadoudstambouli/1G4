@@ -7,7 +7,8 @@
 * Configurer une connexion Ethernet ou Wi-Fi, en utilisant DHCP ou une configuration IPv4 manuelle avec le masque, la passerelle et le DNS appropriés.
 * Accéder à l’interface d’administration d’un routeur et implémenter la configuration de base.
 * Diagnostiquer des problèmes réseau simples à l’aide de ping, tracert et nslookup, et vérifier les paramètres du pare-feu Windows.
-* Observer des échanges dans Wireshark pour repérer les adresses MAC et IP et reconnaître les principaux échanges ICMP, DHCP, DNS et TLS.
+
+
 
 ## Les éléments du réseau&#x20;
 
